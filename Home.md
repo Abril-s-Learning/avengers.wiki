@@ -3,4 +3,4 @@
 hola mundo
 
 ### Para más información
-Contactarme [Contactarme aquí](About us)
+Contactarme [aquí](About us)
